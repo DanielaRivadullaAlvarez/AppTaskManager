@@ -9,7 +9,7 @@ Permite añadir, marcar como completadas y eliminar tareas. Muestra progreso en 
 - Marca las tareas completadas con el checkbox.
 - Elimina tareas con el icono de la papelera.
 
-[Ver demo en Netlify](#)
+[Ver demo en Netlify](https://apptaskmanagervite.netlify.app)
 
 ## Funcionalidades
 
